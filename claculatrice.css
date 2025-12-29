@@ -1,0 +1,116 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.cadre {
+  margin: 40px;
+  padding: 20px;
+  width: 40%;
+  height: 50%;
+  align-self: center;
+  justify-self: center;
+  background-color: rgb(183, 195, 207);
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  grid-template-areas:
+    "result result result result"
+    "c del divi mult"
+    "seven eight nine moin"
+    "four five six plus "
+    "one two three egale"
+    "zero zero point .";
+  display: grid;
+  gap: 2%;
+  border-radius: 20px;
+}
+.c,
+.del,
+.divi,
+.mult,
+.seven,
+.eight,
+.nine,
+.moin,
+.four,
+.five,
+.six,
+.plus,
+.one,
+.two,
+.three,
+.egale,
+.zero,
+.point {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-wrap: wrap;
+}
+.c {
+  grid-area: c;
+  background-color: rgb(243, 196, 236);
+}
+.del {
+  grid-area: del;
+  background-color: rgb(243, 196, 236);
+}
+.mult {
+  grid-area: mult;
+  background-color: rgb(243, 196, 236);
+}
+.divi {
+  grid-area: divi;
+  background-color: rgb(243, 196, 236);
+}
+.seven {
+  grid-area: seven;
+}
+.eight {
+  grid-area: eight;
+}
+.nine {
+  grid-area: nine;
+}
+.moin {
+  grid-area: moin;
+  background-color: rgb(243, 196, 236);
+}
+.four {
+  grid-area: four;
+}
+.five {
+  grid-area: five;
+}
+.six {
+  grid-area: six;
+}
+.plus {
+  grid-area: plus;
+  background-color: rgb(243, 196, 236);
+}
+.one {
+  grid-area: one;
+}
+.two {
+  grid-area: two;
+}
+.three {
+  grid-area: three;
+}
+.egale {
+  grid-area: egale;
+  background-color: rgb(243, 196, 236);
+}
+.zero {
+  grid-area: zero;
+}
+.point {
+  grid-area: point;
+}
+.result {
+  grid-area: result;
+  background-color: whitesmoke;
+  border-radius: 10px;
+}

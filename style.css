@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+header {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Carousel */
+img {
+  display: block;
+  margin: auto;
+  border-radius: 8px;
+}
+
+/* Menu */
+.menu-title {
+  cursor: pointer;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  display: none;
+}
+
+.menu li {
+  padding: 8px;
+  background: #e5e7eb;
+  margin-top: 5px;
+}
+
+/* Hover box */
+#hoverBox {
+  width: 200px;
+  height: 100px;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* To-do */
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+#first {
+  top: 4%;
+  right: 0%;
+  width: 300px;
+  height: 100px;
+  background-color: rgb(221, 219, 219);
+  border-radius: 5px;
+}
+
+#btn {
+  background-color: orange;
+  color: white;
+  border-radius: 20px;
+}
+#btn2 {
+  background-color: orange;
+  color: white;
+  border-radius: 20px;
+}
+form {
+  background-color: pink;
+  padding: 40px;
+  margin: 20px;
+  display: block;
+}
+.second {
+  display: block;
+}

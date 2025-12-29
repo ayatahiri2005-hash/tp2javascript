@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP 2 JavaScript – Ex 1 à 15</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="claculatrice.css" />
+    <link rel="stylesheet" href="elzero.css" />
+    <link rel="stylesheet" href="tp.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TP 2 JavaScript</h1>
+      <p>Exercices 1 à 15</p>
+      <button id="themeBtn">🌙 Mode sombre</button>
+    </header>
+
+    <main>
+      <!-- EXERCICE 1 -->
+      <section class="card">
+        <h2>1. Changer la couleur</h2>
+        <div id="first"></div>
+        <button id="btn">Changer couleur</button>
+      </section>
+
+      <!-- EXERCICE 2 -->
+      <section class="card">
+        <h2>2. Afficher / Masquer</h2>
+        <p id="p">bonjour je vais disparaitre si tu cliques</p>
+        <button id="btn2">masquer</button>
+      </section>
+
+      <!-- EXERCICE 3 -->
+      <section class="card">
+        <h2>3. Validation formulaire</h2>
+        <form id="myForm">
+          <label>Email :</label>
+          <input type="text" id="email" placeholder="example@gmail.com" />
+          <label>Nom :</label>
+          <input type="text" id="name" placeholder="name" />
+          <button type="submit">Submit</button>
+          <p id="message"></p>
+        </form>
+      </section>
+
+      <!-- EXERCICE 4 : CALCULATRICE -->
+      <section class="card">
+        <h2>4. Calculatrice</h2>
+        <div class="cadre">
+          <div class="result">
+            <p class="resulta">0</p>
+          </div>
+
+          <button class="plus">+</button>
+          <button class="moin">-</button>
+          <button class="mult">*</button>
+          <button class="divi">/</button>
+
+          <button class="one">1</button>
+          <button class="two">2</button>
+          <button class="three">3</button>
+          <button class="four">4</button>
+          <button class="five">5</button>
+          <button class="six">6</button>
+          <button class="seven">7</button>
+          <button class="eight">8</button>
+          <button class="nine">9</button>
+          <button class="zero">0</button>
+
+          <button class="point">.</button>
+          <button class="egale">=</button>
+          <button class="del">del</button>
+          <button class="c">C</button>
+        </div>
+      </section>
+
+      <!-- EXERCICE 5 -->
+      <section class="card">
+        <h2>5. Carousel d’images</h2>
+        <img id="carousel" src="https://picsum.photos/400/200?1" />
+        <div class="actions">
+          <button onclick="prevImage()">Précédent</button>
+          <button onclick="nextImage()">Suivant</button>
+        </div>
+      </section>
+
+      <!-- EXERCICE 6 -->
+      <section class="card">
+        <h2 class="menu-title" onclick="toggleMenu()">
+          6. Menu déroulant (cliquer)
+        </h2>
+        <ul id="menu" class="menu">
+          <li>Accueil</li>
+          <li>Services</li>
+          <li>Contact</li>
+        </ul>
+      </section>
+
+      <!-- EXERCICE 7 -->
+      <section class="card">
+        <h2>7. Timer</h2>
+        <p>Temps écoulé : <span id="timer">0</span> secondes</p>
+      </section>
+
+      <!-- EXERCICE 8 -->
+      <section class="card">
+        <h2>8. Événements souris</h2>
+        <div id="hoverBox">Passe la souris ici</div>
+      </section>
+
+      <!-- EXERCICE 9 -->
+      <section class="card">
+        <h2>9. To-Do List</h2>
+        <input type="text" id="taskInput" placeholder="Nouvelle tâche" />
+        <button onclick="addTask()">Ajouter</button>
+        <ul id="taskList"></ul>
+      </section>
+
+      <!-- EXERCICE 10 -->
+      <section class="card">
+        <h2>10. Modal</h2>
+        <button onclick="openModal()">Ouvrir la modale</button>
+      </section>
+
+      <div id="modal" class="modal">
+        <div class="modal-content">
+          <p>Ceci est une modale 🎉</p>
+          <button onclick="closeModal()">Fermer</button>
+        </div>
+      </div>
+
+      <!-- EXERCICE 11 -->
+      <section class="card">
+        <h2>11. Filtrage</h2>
+        <input type="text" id="search" placeholder="Rechercher" />
+        <ul id="productList">
+          <li>Clavier</li>
+          <li>Souris</li>
+          <li>Écran</li>
+          <li>Casque</li>
+          <li>Webcam</li>
+        </ul>
+      </section>
+
+      <!-- EXERCICE 12 -->
+      <section class="card">
+        <h2>12. Responsive JS</h2>
+        <p id="responsiveText">Large écran</p>
+      </section>
+
+      <!-- EXERCICE 13 -->
+      <section class="card">
+        <h2>13. Barre de progression</h2>
+        <div class="progress-container">
+          <div id="progress"></div>
+        </div>
+        <button onclick="startProgress()">Démarrer</button>
+      </section>
+
+      <!-- EXERCICE 14 -->
+      <section class="card">
+        <h2>14. Drag & Drop</h2>
+        <div class="drag-container">
+          <div id="dragItem" draggable="true">Glisser</div>
+          <div id="dropZone">Déposer ici</div>
+        </div>
+      </section>
+
+      <!-- EXERCICE 15 -->
+      <section class="card">
+        <h2>15. Thème clair / sombre</h2>
+        <p>Utilise le bouton pour changer le thème</p>
+      </section>
+    </main>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+    <script src="script3.js"></script>
+    <script src="calculatrice.js"></script>
+  </body>
+</html>
